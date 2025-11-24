@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LKPD</title>
+</head>
+<body>
+    <script>
+
+        const nilai = prompt("Masukkan Nilai kamu")
+        const nilaival = Number(nilai)
+
+        if (!nilaival) {
+            alert("Ga ada data yg dimasukan")
+        }
+        if (nilaival >= 90){
+            alert(`bagus nilai lu ${nilaival} melebihi atau sama dengan 80 kamu dapet nilai A`)
+            document.writeln("<p>Selamat lu Lulus ye dengan Nilai A</p>")
+        } else if (nilaival >= 80){
+            alert(`bagus nilai lu ${nilaival} melebihi atau sama dengan 70 kamu dapet nilai B`)
+            document.writeln("<p>Selamat lu Lulus ye dengan Nilai B</p>")
+        } else if (nilaival >= 70){
+            alert(`bagus nilai lu ${nilaival} melebihi atau sama dengan 60 kamu dapet nilai C`)
+            document.writeln("<p>Selamat lu Lulus dengan Nilai C</p>")
+        } else if (nilaival >= 60){
+            alert(`nilai lu ${nilaival} melebihi atau sama dengan 50 kamu dapet nilai D`)
+            document.writeln("<p>Maaf lu ga Lulus dengan Nilai D</p>")
+        } else if (nilaival < 60){
+            alert(`nilai lu itu ${nilaival} kurang dari 50 kamu dapet nilai E`)
+            document.writeln("<p>Maaf lu ga Lulus dengan Nilai E</p>")
+        } else {
+            document.writeln("<p>mohon maaf lu gagal coba lagi tahun depan, NT NT</p>")
+        }
+
+    </script>
+</body>
+</html>
